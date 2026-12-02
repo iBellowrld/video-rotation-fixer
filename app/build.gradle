@@ -1,0 +1,37 @@
+plugins {
+    id 'com.android.application' version '8.13.0'
+}
+
+android {
+    namespace 'app.videorotationfixer'
+    compileSdk 36
+
+    defaultConfig {
+        // Prototype ID. Choose the final publisher ID before the first Play upload.
+        applicationId 'app.videorotationfixer'
+        minSdk 26
+        targetSdk 36
+        versionCode 16
+        versionName '0.4.11'
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt')
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation 'com.squareup:gifencoder:0.10.1'
+    implementation 'com.google.android.material:material:1.14.0'
+    implementation 'androidx.media3:media3-transformer:1.9.4'
+    implementation 'androidx.media3:media3-effect:1.9.4'
+}

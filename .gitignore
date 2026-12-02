@@ -1,0 +1,25 @@
+.android-test/
+.gradle/
+.idea/
+build/
+local.properties
+*.iml
+/outputs/
+/Play Store/
+/Phone Testing/
+/Build Sources/
+/.release-work*/
+/READ ME FIRST.txt
+/ROADMAP.txt
+/my-release-key
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+*.apk
+*.aab
+keystore.properties
+/.env
+/.env.*

@@ -1,0 +1,88 @@
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt">
+    <aapt:attr name="android:drawable">
+        <vector
+            android:width="432dp"
+            android:height="432dp"
+            android:viewportWidth="108"
+            android:viewportHeight="108">
+            <group
+                android:pivotX="54"
+                android:pivotY="54"
+                android:scaleX="0.94"
+                android:scaleY="0.94">
+                <group
+                    android:name="frame_turn"
+                    android:pivotX="54"
+                    android:pivotY="54"
+                    android:rotation="-90">
+                    <path
+                        android:name="frame_outline"
+                        android:pathData="M30,34 H78 Q84,34 84,40 V68 Q84,74 78,74 H30 Q24,74 24,68 V40 Q24,34 30,34 Z"
+                        android:strokeAlpha="0.72"
+                        android:strokeColor="#A9F3CC"
+                        android:strokeWidth="2.6" />
+                    <path
+                        android:fillColor="#FFFFFF"
+                        android:pathData="M49,44 L65,54 L49,64 Z" />
+                </group>
+                <group
+                    android:name="arrow_sweep"
+                    android:pivotX="54"
+                    android:pivotY="54"
+                    android:rotation="-70">
+                    <path
+                        android:name="arrow_fill"
+                        android:fillAlpha="0.20"
+                        android:fillColor="#A9F3CC"
+                        android:pathData="M54,28 A26,26 0,1 0,79.5 59 H73 A19.5,19.5 0,1 1,67.7 40 H58 V46 H78 V26 H72 V35.6 A26,26 0,0 0,54 28 Z" />
+                </group>
+            </group>
+        </vector>
+    </aapt:attr>
+    <target android:name="frame_turn">
+        <aapt:attr name="android:animation">
+            <objectAnimator
+                android:duration="420"
+                android:interpolator="@android:interpolator/fast_out_slow_in"
+                android:propertyName="rotation"
+                android:valueFrom="-90"
+                android:valueTo="0"
+                android:valueType="floatType" />
+        </aapt:attr>
+    </target>
+    <target android:name="frame_outline">
+        <aapt:attr name="android:animation">
+            <objectAnimator
+                android:duration="260"
+                android:interpolator="@android:interpolator/fast_out_slow_in"
+                android:propertyName="strokeAlpha"
+                android:startOffset="310"
+                android:valueFrom="0.72"
+                android:valueTo="0"
+                android:valueType="floatType" />
+        </aapt:attr>
+    </target>
+    <target android:name="arrow_sweep">
+        <aapt:attr name="android:animation">
+            <objectAnimator
+                android:duration="700"
+                android:interpolator="@android:interpolator/fast_out_slow_in"
+                android:propertyName="rotation"
+                android:valueFrom="-70"
+                android:valueTo="0"
+                android:valueType="floatType" />
+        </aapt:attr>
+    </target>
+    <target android:name="arrow_fill">
+        <aapt:attr name="android:animation">
+            <objectAnimator
+                android:duration="550"
+                android:interpolator="@android:interpolator/fast_out_slow_in"
+                android:propertyName="fillAlpha"
+                android:valueFrom="0.20"
+                android:valueTo="1"
+                android:valueType="floatType" />
+        </aapt:attr>
+    </target>
+</animated-vector>

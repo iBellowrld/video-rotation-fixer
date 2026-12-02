@@ -1,0 +1,10 @@
+<resources>
+    <color name="vrf_primary">#91D5BD</color>
+    <color name="vrf_on_primary">#00382B</color>
+    <color name="vrf_primary_container">#0C4D3E</color>
+    <color name="vrf_on_primary_container">#B3F1D9</color>
+    <color name="vrf_surface">#111B16</color>
+    <color name="vrf_card">#192820</color>
+    <color name="vrf_on_surface">#DFECE3</color>
+    <color name="vrf_on_surface_variant">#BDCEC3</color>
+</resources>

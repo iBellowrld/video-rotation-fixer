@@ -1,0 +1,27 @@
+<resources>
+    <style name="BaseTheme" parent="Theme.Material3Expressive.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/vrf_primary</item>
+        <item name="colorOnPrimary">@color/vrf_on_primary</item>
+        <item name="colorPrimaryContainer">@color/vrf_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/vrf_on_primary_container</item>
+        <item name="colorSurface">@color/vrf_surface</item>
+        <item name="colorSurfaceContainerLow">@color/vrf_card</item>
+        <item name="colorOnSurface">@color/vrf_on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/vrf_on_surface_variant</item>
+        <item name="android:windowBackground">@color/vrf_surface</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+    <style name="AppTheme" parent="BaseTheme" />
+
+    <style name="GlassToolbarTitle" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">18sp</item>
+    </style>
+
+    <style name="LaunchTheme" parent="AppTheme">
+        <item name="android:windowBackground">@drawable/splash_starting_window</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>
